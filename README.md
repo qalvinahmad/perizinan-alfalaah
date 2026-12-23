@@ -29,7 +29,7 @@ Sample data only.
 
 ## Stack
 
-Next.js, React, TypeScript, Tailwind CSS, Supabase, Mapbox GL, face-api, deployed on Vercel.
+Next.js, React, TypeScript, Tailwind CSS, Supabase, face-api, deployed on Vercel.
 
 The source code is private.
 
