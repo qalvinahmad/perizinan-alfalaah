@@ -34,3 +34,8 @@ Next.js, React, TypeScript, Tailwind CSS, Supabase, face-api, deployed on Vercel
 The source code is private.
 
 ![Private repository](assets/source/private-repo.png)
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
